@@ -3,6 +3,20 @@
 
 @string{iotj = {IEEE Internet of Things Journal}}
 
+@inproceedings{hsu2027fresgrt,
+  preview     = {fresgrt.png},
+  abbr        = {ICLR'27},
+  bibtex_show = {true},
+  title       = {Learning Frequency-Transferable Radio Digital Twins with Gaussian Ray Tracing},
+  author      = {Hsu, Ting-Wei and Sundaresan, Karthikeyan},
+  booktitle   = {Proc. International Conference on Learning Representations (ICLR)},
+  address     = {San Francisco, CA, USA},
+  year        = {2027},
+  note        = {To appear},
+  selected    = {true},
+  abstract    = {Emerging multi-band systems such as WiFi 7 raise the importance of multi-band radio-frequency digital twins (RFDTs), virtual replicas of how radio signals propagate within a physical site. Existing approaches focus on a single frequency band, and directly predicting unseen bands with them fails because RF propagation varies with frequency, while building an RFDT from multi-band data incurs a measurement overhead that grows with the number of bands. FresGRT is the first one-to-many-band RFDT built on single-band RF measurements with 3D Gaussian ray tracing. It learns a frequency-invariant representation based on the Fresnel equations to achieve cross-band prediction from single-band data, then learns from frequency-selective fading to decouple the physically coupled representation parameters and optimizes them separately with a staged training pipeline. On a real testbed and ray-tracing datasets, FresGRT predicts unseen bands with a mean error of 4.4 dB, a 30 percent improvement over the best baseline, while reducing survey time by 55 percent.}
+}
+
 @inproceedings{hsu2027vipdt,
   preview     = {vlmtwin.png},
   abbr        = {INFOCOM'27},
@@ -30,17 +44,6 @@
   website     = {https://margalab.ece.gatech.edu/projects/digital_twin/AssureNet.html},
   selected    = {true},
   abstract    = {AssureNet couples a curated mmWave neural-radiance-field digital twin with proactive, look-ahead traffic engineering to deliver assured networking for AI-in-the-loop real-time industrial applications. The twin predicts how anticipated mobility and blockages will affect links, letting the network reconfigure beams and multi-hop routes before disruptions occur, via game-theoretic beam selection and admission control. AssureNet meets application requirements about 100 percent of the time (versus at most 35 percent for baselines), with 1.3 to 1.5x higher throughput and roughly 5x lower disruption.}
-}
-
-@article{hsu2026crossband,
-  abbr        = {Under review},
-  bibtex_show = {true},
-  title       = {Cross-band Radio-Frequency Digital Twin},
-  author      = {Hsu, Ting-Wei and Sundaresan, Karthikeyan},
-  year        = {2026},
-  note        = {Under review},
-  abstract    = {An RF digital twin trained on measurements from a single frequency band that predicts propagation at other bands, by recovering the scene properties that do not vary with frequency from the physics of wave propagation. Full details will be posted after review.},
-  selected    = {true}
 }
 
 @article{hsu2026gmtwin,
